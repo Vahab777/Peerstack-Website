@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Barcelona — Heart of Catalonia</title>
+  <link rel="icon" type="image/svg+xml" href="barcelona-logo.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="container header-inner">
+        <div class="logo">
+          <a href="#">
+            <img src="barcelona-logo.svg" alt="FC Barcelona Logo" class="logo-img">
+            <h1>Barce<span>lona</span></h1>
+          </a>
+        </div>
+        <nav class="top-nav" aria-label="Main navigation">
+          <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#sagrada">Architecture</a></li>
+            <li><a href="#camp-nou">Football</a></li>
+            <li><a href="#facts">Tips</a></li>
+            <li><button type="button" id="theme-toggle" class="theme-btn">Dark Mode</button></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="feature">
+      <div class="container feature-inner">
+        <h1>Barcelona — Heart of Catalonia</h1>
+      </div>
+    </section>
+
+    <div class="content">
+      <div class="container content-inner">
+        <aside class="sidebar" aria-label="Section navigation">
+          <h3>Explore</h3>
+          <ul>
+            <li><a href="#about">About Barcelona</a></li>
+            <li><a href="#sagrada">Sagrada Família</a></li>
+            <li><a href="#gothic">Gothic Quarter</a></li>
+            <li><a href="#camp-nou">Camp Nou &amp; FC Barcelona</a></li>
+            <li><a href="#facts">Quick Facts</a></li>
+          </ul>
+
+          <div class="fact-box">
+            <h4>Did you know?</h4>
+            <p id="fact-text">
+              Sagrada Família has been under construction for over 140 years — longer than the Great Pyramids of Giza.
+            </p>
+            <button type="button" id="fact-btn" class="fact-btn">Next Fact</button>
+          </div>
+        </aside>
+
+        <main class="main-content">
+          <div id="about">
+            <p>
+              Barcelona is one of Europe's most vibrant and iconic cities, set along the
+              sparkling Mediterranean coast. As the capital of Catalonia, it blends medieval
+              streets, bold modernist architecture, and the energy of a modern coastal metropolis.
+            </p>
+            <p>
+              With over 300 sunny days a year, golden city beaches, lively street music, and
+              world-famous Catalan cuisine, Barcelona is a place visitors fall in love with
+              immediately.
+            </p>
+            <p>
+              Below are some of the highlights that make this city truly unforgettable.
+            </p>
+          </div>
+
+          <h2 id="sagrada">Sagrada Família &amp; Gaudí's Legacy</h2>
+          <p>
+            The city's most recognizable landmark is the Basílica de la Sagrada Família,
+            designed by visionary architect Antoni Gaudí. Construction began in 1882 and
+            continues to this day. Beyond the basilica, Barcelona is home to the colorful
+            Park Güell, Casa Batlló, and Casa Milà, famous for their curving facades and
+            intricate mosaics.
+          </p>
+
+          <h2 id="gothic">The Gothic Quarter &amp; La Rambla</h2>
+          <p>
+            Barcelona's historic center is a maze of narrow stone alleys, hidden squares, and
+            centuries-old cathedrals dating back to the 14th and 15th centuries. Just beside
+            it runs the famous pedestrian boulevard La Rambla, stretching from Plaça de
+            Catalunya down to the waterfront and passing the bustling La Boqueria market.
+          </p>
+
+          <h2 id="camp-nou">FC Barcelona &amp; Camp Nou</h2>
+          <p>
+            For millions of fans around the world, the city is synonymous with FC Barcelona
+            and its motto "Més que un club" ("More than a club"). Its legendary home stadium,
+            Camp Nou, is the largest in Europe, and the club museum is one of the most visited
+            attractions in all of Spain.
+          </p>
+        </main>
+      </div>
+    </div>
+
+    <section class="footer-blurb" id="facts">
+      <div class="container footer-blurb-inner">
+        <div class="column">
+          <h2>Climate &amp; Beaches</h2>
+          <p>
+            Mild Mediterranean weather makes walking along the Barceloneta seafront enjoyable
+            year-round, while beach season runs from May through October.
+          </p>
+        </div>
+
+        <div class="column">
+          <h2>Local Cuisine</h2>
+          <p>
+            Be sure to try seafood paella, classic tapas, tomato bread (pa amb tomàquet),
+            and traditional Catalan cream for dessert.
+          </p>
+          <h2>Getting Around</h2>
+          <p>
+            Barcelona has a fast metro network, trams, and plenty of bike lanes, though the
+            best way to experience the city center is on foot — every corner hides charming
+            plazas and cozy cafés.
+          </p>
+        </div>
+
+        <div class="column">
+          <h2>Language &amp; Culture</h2>
+          <p>
+            The city has two official languages: Spanish and Catalan. Locals take great pride
+            in their heritage, festivals, art, and welcoming Mediterranean lifestyle.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>
+          &copy; <span id="current-year">2026</span> <a href="#">Barcelona Guide</a> &#124;
+          <a href="#about">About</a> &#124;
+          <a href="#facts">Travel Tips</a>
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top">&uarr;</button>
+  <script src="script.js"></script>
+</body>
+</html>
